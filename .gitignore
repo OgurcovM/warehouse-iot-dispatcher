@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+.vs/
+.idea/
+.qa/
+data/*.json
+artifacts/
+report/qa/
+*.user
+*.suo
+
